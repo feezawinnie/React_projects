@@ -9,6 +9,7 @@ function TodoApp() {
         "reactjsexample.com",
         "A To do app developed using to consolidate your knowledge about React"
     ]);
+    
 
     function addTodo(newTodo:string){
            setTodos([...todos, newTodo])
